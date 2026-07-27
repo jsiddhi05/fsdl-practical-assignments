@@ -45,7 +45,7 @@ This repository contains all my Full Stack Development Lab (FSDL) practical assi
 ## Hosted Portfolio Website
 
 Live Website:
-(Add GitHub Pages link after deployment)
+https://jsiddhi05.github.io/fsdl-practical-assignments/
 
 ---
 
