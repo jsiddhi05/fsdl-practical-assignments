@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Gallery</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+    }
+
+    /* Buttons */
+    .buttons button {
+      margin: 5px;
+      padding: 10px;
+      background: #007BFF;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .item {
+      width: 150px;
+    }
+
+    .item img {
+      width: 100%;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>Image Gallery</h2>
+
+<!-- Filter Buttons -->
+<div class="buttons">
+  <button onclick="filter('all')">All</button>
+  <button onclick="filter('nature')">Nature</button>
+  <button onclick="filter('animals')">Animals</button>
+</div>
+
+<!-- Images -->
+<div class="gallery">
+  <div class="item" data-category="nature">
+    <img src="https://picsum.photos/200">
+  </div>
+
+  <div class="item" data-category="animals">
+    <img src="https://picsum.photos/300">
+  </div>
+
+  <div class="item" data-category="nature">
+    <img src="https://picsum.photos/400">
+  </div>
+
+  <div class="item" data-category="animals">
+    <img src="https://picsum.photos/700">
+  </div>
+</div>
+
+<script>
+function filter(category) {
+  let items = document.querySelectorAll(".item");
+
+  items.forEach(function(item) {
+    let cat = item.getAttribute("data-category");
+
+    if (category === "all" || cat === category) {
+      item.style.display = "block";
+    } else {
+      item.style.display = "none";
+    }
+  });
+}
+</script>
+
+</body>
+</html>

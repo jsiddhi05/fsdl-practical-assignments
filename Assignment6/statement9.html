@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Drag and Drop List</title>
+  <style>
+    li {
+      padding: 10px;
+      border: 1px solid black;
+      margin: 5px;
+      list-style: none;
+      cursor: move;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Drag and Drop List</h2>
+
+<ul id="list">
+  <li draggable="true">Item 1</li>
+  <li draggable="true">Item 2</li>
+  <li draggable="true">Item 3</li>
+  <li draggable="true">Item 4</li>
+</ul>
+
+<script>
+const list = document.getElementById("list");
+let draggedItem = null;
+
+// when drag starts
+list.addEventListener("dragstart", function(e) {
+  draggedItem = e.target;
+});
+
+// allow drop
+list.addEventListener("dragover", function(e) {
+  e.preventDefault();
+});
+
+// when dropped
+list.addEventListener("drop", function(e) {
+  e.preventDefault();
+
+  if (e.target.tagName === "LI") {
+    list.insertBefore(draggedItem, e.target);
+  }
+});
+</script>
+
+</body>
+</html>

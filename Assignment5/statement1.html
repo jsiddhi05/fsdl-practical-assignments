@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Shopping Cart</h2>
+
+<div>
+  <p>Product A - ₹100</p>
+  <button onclick="decrease()">-</button>
+  <span id="qty">1</span>
+  <button onclick="increase()">+</button>
+</div>
+
+<h3>Total: ₹<span id="total">100</span></h3>
+
+<script>
+let price = 100;
+let quantity = 1;
+
+// increase quantity
+function increase() {
+  quantity++;
+  update();
+}
+
+// decrease quantity
+function decrease() {
+  if (quantity > 1) {
+    quantity--;
+    update();
+  }
+}
+
+// update UI
+function update() {
+  document.getElementById("qty").innerText = quantity;
+  document.getElementById("total").innerText = price * quantity;
+}
+</script>
+
+</body>
+</html>

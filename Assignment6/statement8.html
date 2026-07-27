@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Photo Gallery</title>
+  <style>
+    body {
+      font-family: Arial;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .item {
+      width: 30%;
+      margin: 10px;
+      overflow: hidden;
+    }
+
+    .item img {
+      width: 100%;
+      transition: 0.3s;
+    }
+
+    /* Hover effect */
+    .item:hover img {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+
+<h2>Photo Gallery</h2>
+
+<div class="gallery">
+  <div class="item"><img src="https://picsum.photos/300?1"></div>
+  <div class="item"><img src="https://picsum.photos/300?2"></div>
+  <div class="item"><img src="https://via.placeholder.com/300"></div>
+  <div class="item"><img src="https://via.placeholder.com/300"></div>
+  <div class="item"><img src="https://via.placeholder.com/300"></div>
+  <div class="item"><img src="https://via.placeholder.com/300"></div>
+</div>
+
+</body>
+</html>

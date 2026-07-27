@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Portfolio</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .navbar a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .navbar a:hover {
+      color: yellow;
+    }
+
+    /* Header */
+    .header {
+      background: #007BFF;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    /* Sections */
+    .section {
+      padding: 20px;
+    }
+
+    h2 {
+      color: #007BFF;
+    }
+
+    /* Skills */
+    .skills li {
+      background: #f4f4f4;
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 5px;
+    }
+
+    /* Projects */
+    .projects {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #f9f9f9;
+      padding: 15px;
+      width: 30%;
+      border-radius: 10px;
+      box-shadow: 0 0 5px gray;
+    }
+
+    /* Footer */
+    .footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- Header -->
+<div class="header">
+  <h1>John Doe</h1>
+  <p>Web Developer</p>
+</div>
+
+<!-- About -->
+<div id="about" class="section">
+  <h2>About</h2>
+  <p>I am a passionate developer skilled in building web applications using HTML, CSS, and JavaScript.</p>
+</div>
+
+<!-- Skills -->
+<div id="skills" class="section">
+  <h2>Skills</h2>
+  <ul class="skills">
+    <li>HTML, CSS, JavaScript</li>
+    <li>MongoDB</li>
+    <li>React (Basic)</li>
+  </ul>
+</div>
+
+<!-- Projects -->
+<div id="projects" class="section">
+  <h2>Projects</h2>
+
+  <div class="projects">
+    <div class="card">
+      <h3>To-Do List</h3>
+      <p>Task manager with add/delete functionality.</p>
+    </div>
+
+    <div class="card">
+      <h3>Shopping Cart</h3>
+      <p>Dynamic cart with quantity and total price.</p>
+    </div>
+
+    <div class="card">
+      <h3>Notes App</h3>
+      <p>Notes stored using localStorage.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Contact -->
+<div id="contact" class="section">
+  <h2>Contact</h2>
+  <p>Email: john@example.com</p>
+  <p>Phone: 1234567890</p>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+  <p>© 2026 My Portfolio</p>
+</div>
+
+</body>
+</html>

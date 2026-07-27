@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Product Filter</h2>
+
+<!-- Dropdown -->
+<select id="category" onchange="filterProducts()">
+  <option value="all">All</option>
+  <option value="electronics">Electronics</option>
+  <option value="clothing">Clothing</option>
+</select>
+
+<br><br>
+
+<!-- Products -->
+<ul id="productList">
+  <li data-category="electronics">Laptop</li>
+  <li data-category="electronics">Mobile</li>
+  <li data-category="clothing">Shirt</li>
+  <li data-category="clothing">Jeans</li>
+</ul>
+
+<script>
+function filterProducts() {
+  let selected = document.getElementById("category").value;
+  let items = document.querySelectorAll("#productList li");
+
+  items.forEach(function(item) {
+    let category = item.getAttribute("data-category");
+
+    if (selected === "all" || category === selected) {
+      item.style.display = "";
+    } else {
+      item.style.display = "none";
+    }
+  });
+}
+</script>
+
+</body>
+</html>

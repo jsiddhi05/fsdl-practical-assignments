@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body class="bg-black">
+
+    <!-- Navbar Starts -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark py-3">
+    <div class="container-fluid px-4">
+        <a class="navbar-brand" href="#">
+            <img src="images/letter-s.png" alt="Logo" class="navbar-logo">
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav m-auto mb-2 mb-lg-0 gap-3">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="#">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="#">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="#">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="#">Certification</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="#">Contact</a>
+                </li>
+            </ul>
+           <a class="btn mybtn rounded-0 text-uppercase bg-green" href="#contact">Let's Talk</a>
+        </div>
+    </div>
+</nav>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+  (function () {
+    emailjs.init("YOUR_PUBLIC_KEY"); // ← replace
+  })();
+</script>
+
+  </body>
+</html>
+
+<!--All sections-->
+
+<main>
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- TEXT -->
+        <div class="col-12 col-lg-6 text-center text-lg-start">
+          <p class="hero-intro">Hello I'm</p>
+
+          <h1 class="hero-title">
+            <span>Siddhi Jagtap</span>
+          </h1>
+
+          <p class="txt-gray">
+            I'm a BTech student at PCCOE Pune, passionate about technology.
+          </p>
+
+          <p class="hero-subtext">
+            Welcome to my Portfolio
+          </p>
+
+          <a class="btn mybtn rounded-0 text-uppercase bg-green mt-3" href="#">
+            View Portfolio
+          </a>
+        </div>
+
+        <!-- IMAGE -->
+        <div class="col-12 col-lg-6 text-center">
+        <div class="image-container">
+  <img src="images/my-photo.jpeg" alt="My Photo" class="profile-img">
+</div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+<section id="about" class="about-section">
+  <div class="container">
+    <div class="row justify-content-center">
+
+      <div class="col-lg-8 text-center text-lg-start">
+        <p class="about-small-title">LET ME INTRODUCE MYSELF</p>
+
+        <h2 class="about-title">
+          About <span>Me</span>
+        </h2>
+
+        <p class="about-text">
+          Hi, I'm Siddhi, a BTech student at PCCOE Pune with a strong interest in
+          technology and development. I enjoy learning modern tools, building
+          clean user interfaces, and turning ideas into real-world solutions.
+        </p>
+
+        <p class="about-text">
+          I am continuously improving my skills in web development and exploring
+          new technologies to grow as a developer.
+        </p>
+
+        <a href="#contact" class="btn mybtn bg-green text-uppercase mt-3">
+          Resume
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="skills-section">
+  <div class="container text-center">
+
+    <h2 class="section-title">Expertise & Skills</h2>
+    <p class="section-subtitle">
+      Technologies and tools I work with
+    </p>
+
+    <div class="row g-4 mt-4">
+
+      <!-- Skill 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card">
+          <i class="bi bi-code-slash skill-icon"></i>
+          <h5>Full Stack Development</h5>
+          <p>HTML, CSS, JavaScript, Bootstrap</p>
+        </div>
+      </div>
+
+      <!-- Skill 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card">
+          <i class="bi bi-cpu skill-icon"></i>
+          <h5>Machine Learning</h5>
+          <p>Python, ML Models, Data Analysis</p>
+        </div>
+      </div>
+
+      <!-- Skill 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card">
+          <i class="bi bi-database skill-icon"></i>
+          <h5>Database</h5>
+          <p>MySQL, MongoDB</p>
+        </div>
+      </div>
+
+      <!-- Skill 4 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card">
+          <i class="bi bi-braces skill-icon"></i>
+          <h5>Java</h5>
+          <p>Core Java, OOP Concepts</p>
+        </div>
+      </div>
+
+      <!-- Skill 5 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card">
+          <i class="bi bi-terminal skill-icon"></i>
+          <h5>Python</h5>
+          <p>Automation, Data Processing</p>
+        </div>
+      </div>
+
+      <!-- Skill 6 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card">
+          <i class="bi bi-github skill-icon"></i>
+          <h5>Tools</h5>
+          <p>Git, GitHub, VS Code</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="projects" class="projects-section">
+  <div class="container text-center">
+    <h2 class="section-title">Projects</h2>
+    <p class="section-subtitle">A few things I’ve built</p>
+
+    <div class="row g-4 mt-4">
+
+      <!-- Project 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="project-card">
+          <img src="images/harvestify.jpg" alt="Harvestify" class="project-img">
+          <div class="project-body">
+            <h5>Harvestify</h5>
+            <p>
+              Crop recommendation system using Machine Learning to help farmers
+              choose the right crops.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="project-card">
+          <img src="images/smart-automation.jpg" alt="Smart Automation" class="project-img">
+          <div class="project-body">
+            <h5>Smart Automation</h5>
+            <p>
+              Automation-based system to improve productivity and reduce manual
+              work.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="project-card">
+          <img src="images/empowerher.jpg" alt="EmpowerHer" class="project-img">
+          <div class="project-body">
+            <h5>EmpowerHer</h5>
+            <p>
+              A platform designed to support and empower women through
+              technology.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="certifications" class="certification-section">
+  <div class="container text-center">
+
+    <h2 class="section-title">Certifications</h2>
+    <p class="section-subtitle">Professional courses & achievements</p>
+
+    <div class="row g-4 mt-4">
+
+      <!-- Web Development -->
+      <div class="col-lg-4 col-md-6">
+        <div class="cert-card">
+          <h5>Full Stack Web Development</h5>
+          <span class="cert-duration">Duration: Self-paced</span>
+
+          <p>
+            Comprehensive full-stack web development course covering HTML, CSS,
+            JavaScript, React, Node.js, databases, and deployment.
+          </p>
+
+          <a href="certificates/web-development.pdf"
+             target="_blank"
+             class="btn cert-btn">
+            View Certificate
+          </a>
+        </div>
+      </div>
+
+      <!-- Java -->
+      <div class="col-lg-4 col-md-6">
+        <div class="cert-card">
+          <h5>Java Programming Masterclass</h5>
+          <span class="cert-duration">Duration: 100+ Hours</span>
+
+          <p>
+            In-depth Java programming course covering Java 8–17, OOP concepts,
+            industry best practices, and certification preparation.
+          </p>
+
+          <a href="certificates/java.pdf"
+             target="_blank"
+             class="btn cert-btn">
+            View Certificate
+          </a>
+        </div>
+      </div>
+
+      <!-- Data Science -->
+      <div class="col-lg-4 col-md-6">
+        <div class="cert-card">
+          <h5>Data Science (NPTEL)</h5>
+          <span class="cert-duration">Duration: 4 Weeks</span>
+
+          <p>
+            NPTEL certified course covering data analysis fundamentals,
+            statistics, and introductory machine learning concepts.
+          </p>
+
+          <a href="certificates/data-science.pdf"
+             target="_blank"
+             class="btn cert-btn">
+            View Certificate
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" class="contact-section">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+
+      <!-- Contact Info -->
+      <div class="col-lg-5">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-text">
+          Feel free to reach out for collaborations or queries.
+        </p>
+
+        <ul class="contact-list">
+          <li><strong>Phone:</strong> 7420997788</li>
+          <li><strong>LinkedIn:</strong> linkedin.com/in/yourprofile</li>
+          <li><strong>GitHub:</strong> github.com/yourusername</li>
+        </ul>
+      </div>
+
+      <!-- Contact Form -->
+      <form id="contactForm" class="contact-form-box">
+  <h4>Send a Message</h4>
+
+  <input type="text" name="name" class="form-control mb-3" placeholder="Your Name" required>
+
+  <input type="email" name="email" class="form-control mb-3" placeholder="Your Email" required>
+
+  <textarea name="message" class="form-control mb-3" rows="4" placeholder="Your Message" required></textarea>
+
+  <button type="submit" class="btn bg-green w-100 text-uppercase">
+    Send Message
+  </button>
+</form>
+
+
+
+
+
+</main>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  emailjs.send("service_mv8n7eo", "YOUR_TEMPLATE_ID", {
+    from_name: this.name.value,
+    from_email: this.email.value,
+    message: this.message.value,
+    to_email: "siddhijagtap7420@gmail.com"
+  })
+  .then(() => {
+    alert("Message sent successfully!");
+    this.reset();
+  })
+  .catch((error) => {
+    console.error("EmailJS error:", error);
+    alert("Failed to send message");
+  });
+});
+</script>

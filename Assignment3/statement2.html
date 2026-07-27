@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Attendance Pie Chart</title>
+</head>
+<body>
+
+<h2>Attendance Distribution</h2>
+
+<canvas id="myChart" width="300" height="300"></canvas>
+
+<!-- Chart.js -->
+<script src="chart.js"></script>  
+<!-- OR use this if testing -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> -->
+
+<script>
+const ctx = document.getElementById('myChart');
+
+new Chart(ctx, {
+  type: 'pie',
+  data: {
+    labels: ['Present', 'Absent', 'Leave'],
+    datasets: [{
+      data: [60, 25, 15],
+      backgroundColor: ['green', 'red', 'orange']
+    }]
+  }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>String Operations</h2>
+
+<input type="text" id="inputText" placeholder="Enter text">
+<button onclick="processText()">Process</button>
+
+<h3>Reversed: <span id="reverse"></span></h3>
+<h3>Uppercase: <span id="upper"></span></h3>
+<h3>Lowercase: <span id="lower"></span></h3>
+<h3>Length: <span id="length"></span></h3>
+
+<script>
+function processText() {
+  let text = document.getElementById("inputText").value;
+
+  // reverse
+  let rev = text.split("").reverse().join("");
+
+  // uppercase
+  let up = text.toUpperCase();
+
+  // lowercase
+  let low = text.toLowerCase();
+
+  // length
+  let len = text.length;
+
+  // display
+  document.getElementById("reverse").innerText = rev;
+  document.getElementById("upper").innerText = up;
+  document.getElementById("lower").innerText = low;
+  document.getElementById("length").innerText = len;
+}
+</script>
+
+</body>
+</html>

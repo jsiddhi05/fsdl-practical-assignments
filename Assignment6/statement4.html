@@ -1,0 +1,47 @@
+<!--. Develop a Real-Time Profile Previewer where user input in a form is instantly reflected in a profile card layout.-->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile Preview</title>
+  <style>
+    .card {
+      border: 1px solid black;
+      width: 250px;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Profile Form</h2>
+
+<!-- Input Form -->
+<input type="text" id="name" placeholder="Enter Name"><br><br>
+<input type="text" id="bio" placeholder="Enter Bio"><br><br>
+
+<!-- Profile Preview -->
+<div class="card">
+  <h3 id="previewName">Your Name</h3>
+  <p id="previewBio">Your bio will appear here</p>
+</div>
+
+<script>
+const nameInput = document.getElementById("name");
+const bioInput = document.getElementById("bio");
+
+const previewName = document.getElementById("previewName");
+const previewBio = document.getElementById("previewBio");
+
+// Real-time update
+nameInput.addEventListener("keyup", function() {
+  previewName.innerText = nameInput.value;
+});
+
+bioInput.addEventListener("keyup", function() {
+  previewBio.innerText = bioInput.value;
+});
+</script>
+
+</body>
+</html>

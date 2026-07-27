@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Skill Bar</title>
+  <style>
+    .container {
+      width: 300px;
+      margin-top: 10px;
+    }
+
+    .skill-name {
+      margin-bottom: 5px;
+    }
+
+    .bar {
+      width: 100%;
+      background-color: #ddd;
+    }
+
+    .fill {
+      height: 20px;
+      background-color: green;
+      width: 0%;
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Skill Bar Component</h2>
+
+<!-- Input -->
+<input type="text" id="skill" placeholder="Skill name">
+<input type="number" id="percent" placeholder="Percentage">
+<button onclick="addSkill()">Add Skill</button>
+
+<!-- Output -->
+<div id="skillsContainer"></div>
+
+<script>
+function addSkill() {
+  const skill = document.getElementById("skill").value;
+  const percent = document.getElementById("percent").value;
+
+  const container = document.createElement("div");
+  container.className = "container";
+
+  container.innerHTML = `
+    <div class="skill-name">${skill}</div>
+    <div class="bar">
+      <div class="fill" style="width:${percent}%">
+        ${percent}%
+      </div>
+    </div>
+  `;
+
+  document.getElementById("skillsContainer").appendChild(container);
+}
+</script>
+
+</body>
+</html>

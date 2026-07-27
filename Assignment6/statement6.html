@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Gallery</title>
+  <style>
+    .card {
+      border: 1px solid black;
+      width: 200px;
+      padding: 10px;
+      margin: 10px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Product Gallery</h2>
+
+<div id="products"></div>
+
+<script>
+// JSON data
+const data = [
+  { name: "Phone", price: 10000 },
+  { name: "Laptop", price: 50000 },
+  { name: "Headphones", price: 2000 }
+];
+
+// loop through data
+data.forEach(function(product) {
+
+  const card = document.createElement("div");
+  card.className = "card";
+
+  card.innerHTML = `
+    <h3>${product.name}</h3>
+    <p>Price: ₹${product.price}</p>
+    <button onclick="buyNow('${product.name}')">Buy Now</button>
+  `;
+
+  document.getElementById("products").appendChild(card);
+});
+
+// button action
+function buyNow(name) {
+  alert(name + " purchased!");
+}
+</script>
+
+</body>
+</html>

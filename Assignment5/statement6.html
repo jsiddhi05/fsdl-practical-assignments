@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Quiz Application</h2>
+
+<form id="quizForm">
+
+<p>1. Capital of India?</p>
+<input type="radio" name="q1" value="Delhi"> Delhi<br>
+<input type="radio" name="q1" value="Mumbai"> Mumbai<br>
+
+<p>2. 2 + 2 = ?</p>
+<input type="radio" name="q2" value="3"> 3<br>
+<input type="radio" name="q2" value="4"> 4<br>
+
+<p>3. HTML stands for?</p>
+<input type="radio" name="q3" value="Hyper Text Markup Language"> Hyper Text Markup Language<br>
+<input type="radio" name="q3" value="High Text Machine Language"> High Text Machine Language<br>
+
+<br>
+<button type="button" onclick="submitQuiz()">Submit</button>
+
+</form>
+
+<h3 id="result"></h3>
+
+<script>
+function submitQuiz() {
+  let score = 0;
+
+  // correct answers
+  let answers = {
+    q1: "Delhi",
+    q2: "4",
+    q3: "Hyper Text Markup Language"
+  };
+
+  let form = document.forms["quizForm"];
+
+  // check answers
+  for (let q in answers) {
+    if (form[q].value === answers[q]) {
+      score++;
+    }
+  }
+
+  // display score
+  document.getElementById("result").innerText =
+    "Your Score: " + score + "/3";
+}
+</script>
+
+</body>
+</html>

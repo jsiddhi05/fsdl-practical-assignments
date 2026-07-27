@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Digital Glossary</title>
+    <style>
+        body{ font-family: Arial;}
+        input{margin-bottom: 10px;padding: 5px;}
+        table{border-collapse: collapse;width:100%;}
+        th,td{border:1px solid black;padding :8px;}
+    </style>
+</head>
+<body>
+    <h2>HTML Tags Glossary</h2>
+    
+    <!--UI : Search Bar-->
+    <input type="text" id="search" placeholder="Search tags...">
+
+    <!--UI table-->
+    <table id="glossaryTable">
+       <tr>
+        <th>Tag</th>
+        <th>Description</th>
+       </tr>
+       <tr>
+        <td>&lt;b&gt;</td>
+        <td>Italic text</td>
+       </tr>
+       <tr>
+        <td>&lt;p&gt;</td>
+        <td>Paragraph</td>
+       </tr>
+       
+        
+    </table>
+    <script>
+        const searchInput =document.getElementById("search");
+        const table=document.getElementById("glossaryTable");
+        const rows=table.getElementsByTagName("tr");
+
+        searchInput.addEventListener("keyup",function(){
+            const filter=searchInput.value.toLowerCase();
+
+            for(let i=1;i<rows.length;i++){
+                let text=rows[i].innerText.toLowerCase();
+                
+                if(text.includes(filter)){
+                    rows[i].style.display="";
+                }else{
+                    rows[i].style.display="none"
+                }
+            }
+
+        });
+    </script>
+</body>
+</html>

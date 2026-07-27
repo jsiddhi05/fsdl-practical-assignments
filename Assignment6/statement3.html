@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pricing Toggle</title>
+  <style>
+    .box {
+      border: 1px solid black;
+      padding: 10px;
+      width: 200px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Pricing Plans</h2>
+
+<!-- Toggle Button -->
+<button onclick="togglePrice()">Switch to Yearly</button>
+
+<!-- Plans -->
+<div class="box">
+  <h3>Basic</h3>
+  <p id="basic">$10/month</p>
+</div>
+
+<div class="box">
+  <h3>Pro</h3>
+  <p id="pro">$20/month</p>
+</div>
+
+<script>
+let isYearly = false;
+
+function togglePrice() {
+  const basic = document.getElementById("basic");
+  const pro = document.getElementById("pro");
+  const btn = document.querySelector("button");
+
+  if (!isYearly) {
+    basic.innerText = "$100/year";
+    pro.innerText = "$200/year";
+    btn.innerText = "Switch to Monthly";
+    isYearly = true;
+  } else {
+    basic.innerText = "$10/month";
+    pro.innerText = "$20/month";
+    btn.innerText = "Switch to Yearly";
+    isYearly = false;
+  }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Responsive Navbar</title>
+  <style>
+    body { font-family: Arial; }
+
+    .navbar {
+      background: black;
+      padding: 10px;
+    }
+
+    .navbar a {
+      color: white;
+      margin-right: 15px;
+      text-decoration: none;
+    }
+
+    .dropdown {
+      display: inline-block;
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background: white;
+      min-width: 120px;
+    }
+
+    .dropdown-content a {
+      display: block;
+      color: black;
+      padding: 5px;
+    }
+
+    /* show dropdown */
+    .show {
+      display: block;
+    }
+
+    
+  </style>
+</head>
+<body>
+
+<div class="navbar">
+  <a href="#">Home</a>
+  <a href="#">About</a>
+
+  <div class="dropdown">
+    <a href="#" onclick="toggleMenu()">Services ▼</a>
+    <div id="menu" class="dropdown-content">
+      <a href="#">Web</a>
+      <a href="#">App</a>
+    </div>
+  </div>
+</div>
+
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

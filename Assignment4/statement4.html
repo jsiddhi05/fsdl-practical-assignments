@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blog Layout</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+
+      /* 🔥 Important fix */
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    .header {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    /* Main container */
+    .container {
+      display: flex;
+      flex: 1; /* 🔥 pushes footer down */
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 25%;
+      background: #f4f4f4;
+      padding: 15px;
+    }
+
+    /* Content */
+    .content {
+      width: 75%;
+      padding: 15px;
+    }
+
+    /* Footer */
+    .footer {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }   
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <h2>My Blog</h2>
+  </div>
+
+  <div class="container">
+    <div class="sidebar">
+      <h3>Categories</h3>
+      <p>Tech</p>
+      <p>Travel</p>
+      <p>Food</p>
+    </div>
+
+    <div class="content">
+      <h3>Blog Title</h3>
+      <p>This is the main content area where blog posts are displayed.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>© 2026 My Blog</p>
+  </div>
+
+</body>
+</html>

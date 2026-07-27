@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bar Chart - Students</title>
+</head>
+<body>
+
+<h2>Students in Departments</h2>
+
+<canvas id="myChart" width="400" height="200"></canvas>
+
+<!-- Load Chart.js (OFFLINE file) -->
+<script src="chart.js"></script>
+
+<script>
+const ctx = document.getElementById('myChart');
+
+// Create chart
+new Chart(ctx, {
+  type: 'bar',
+  data: {
+    labels: ['CSE', 'ECE', 'MECH', 'CIVIL'],
+    datasets: [{
+      label: 'Number of Students',
+      data: [120, 90, 60, 40],
+      backgroundColor: ['red', 'blue', 'green', 'orange']
+    }]
+  },
+  options: {
+    responsive: true,
+    scales: {
+      y: {
+        beginAtZero: true
+      }
+    }
+  }
+});
+</script>
+
+</body>
+</html>

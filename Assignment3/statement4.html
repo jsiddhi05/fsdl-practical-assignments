@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Performance</title>
+</head>
+<body>
+
+<h2>Student Performance</h2>
+
+<!-- BAR CHART -->
+<h3>Marks</h3>
+<canvas id="marksChart"></canvas>
+
+<!-- PIE CHART -->
+<h3>Attendance</h3>
+<canvas id="attendanceChart"></canvas>
+
+<!-- PROGRESS BAR -->
+<h3>Progress</h3>
+<canvas id="progressChart"></canvas>
+
+<!-- Chart.js -->
+<script src="chart.js"></script>
+<!-- OR for testing -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> -->
+
+<script>
+// DATA
+const subjects = ["Math", "Science", "English"];
+const scores = [80, 70, 90];
+
+// 🔵 BAR CHART (Marks)
+new Chart(document.getElementById("marksChart"), {
+  type: 'bar',
+  data: {
+    labels: subjects,
+    datasets: [{
+      label: 'Marks',
+      data: scores,
+      backgroundColor: 'blue'
+    }]
+  }
+});
+
+// 🟢 PIE CHART (Attendance)
+new Chart(document.getElementById("attendanceChart"), {
+  type: 'pie',
+  data: {
+    labels: ['Present', 'Absent'],
+    datasets: [{
+      data: [75, 25],
+      backgroundColor: ['green', 'red']
+    }]
+  }
+});
+
+// 🟠 DOUGHNUT CHART (Progress)
+new Chart(document.getElementById("progressChart"), {
+  type: 'doughnut',
+  data: {
+    labels: ['Completed', 'Remaining'],
+    datasets: [{
+      data: [80, 20],
+      backgroundColor: ['green', 'lightgray']
+    }]
+  }
+});
+</script>
+
+</body>
+</html>

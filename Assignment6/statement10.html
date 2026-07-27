@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FAQ Accordion</title>
+  <style>
+    .question {
+      background: #eee;
+      padding: 10px;
+      cursor: pointer;
+      border: 1px solid black;
+      margin-top: 5px;
+    }
+
+    .answer {
+      display: none;
+      padding: 10px;
+      border: 1px solid black;
+    }
+  </style>
+</head>
+<body>
+
+<h2>FAQ Accordion</h2>
+
+<div class="question">What is HTML?</div>
+<div class="answer">HTML is used to create web pages.</div>
+
+<div class="question">What is CSS?</div>
+<div class="answer">CSS is used for styling.</div>
+
+<div class="question">What is JavaScript?</div>
+<div class="answer">JavaScript adds interactivity.</div>
+
+<script>
+const questions = document.querySelectorAll(".question");
+
+questions.forEach(function(q) {
+  q.addEventListener("click", function() {
+    const answer = q.nextElementSibling;
+    answer.style.display =
+      (answer.style.display === "block") ? "none" : "block";
+  });
+});
+</script>
+
+</body>
+</html>

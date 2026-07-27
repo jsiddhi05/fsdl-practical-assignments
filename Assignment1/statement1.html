@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Student Record System</h2>
+
+<input id="name" placeholder="Name"><br><br>
+<input id="roll" placeholder="Roll No"><br><br>
+<input id="branch" placeholder="Branch"><br><br>
+
+<button onclick="addStudent()">Add Student</button>
+<button onclick="loadStudents()">Show Students</button>
+
+<ul id="list"></ul>
+
+<script>
+function addStudent() {
+  fetch('http://localhost:3000/add', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+      name: document.getElementById("name").value,
+      roll: document.getElementById("roll").value,
+      branch: document.getElementById("branch").value
+    })
+  })
+  .then(() => loadStudents());
+}
+
+function loadStudents() {
+  fetch('http://localhost:3000/students')
+    .then(res => res.json())
+    .then(data => {
+      const list = document.getElementById("list");
+      list.innerHTML = "";
+
+      data.forEach(function(s) {
+        const li = document.createElement("li");
+        li.innerText = s.name + " | " + s.roll + " | " + s.branch;
+        list.appendChild(li);
+      });
+    });
+}
+</script>
+
+</body>
+</html>

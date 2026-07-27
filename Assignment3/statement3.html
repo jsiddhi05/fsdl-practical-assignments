@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather Dashboard</title>
+</head>
+<body>
+
+<h2>Weather Dashboard</h2>
+
+<!-- Bar Chart -->
+<h3>Temperature (Bar Chart)</h3>
+<canvas id="barChart"></canvas>
+
+<!-- Line Chart -->
+<h3>Temperature Trend (Line Chart)</h3>
+<canvas id="lineChart"></canvas>
+
+<!-- Pie Chart -->
+<h3>Weather Distribution</h3>
+<canvas id="pieChart"></canvas>
+
+<!-- Chart.js -->
+<script src="chart.js"></script>
+<!-- OR use CDN -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> -->
+
+<script>
+const labels = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+const temps = [30,35,28,32,36,40,38];
+
+// 🔵 BAR CHART
+new Chart(document.getElementById("barChart"), {
+  type: 'bar',
+  data: {
+    labels: labels,
+    datasets: [{
+      label: 'Temperature',
+      data: temps,
+      backgroundColor: 'blue'
+    }]
+  }
+});
+
+// 🔴 LINE CHART
+new Chart(document.getElementById("lineChart"), {
+  type: 'line',
+  data: {
+    labels: labels,
+    datasets: [{
+      label: 'Temperature Trend',
+      data: temps,
+      borderColor: 'red',
+      fill: false
+    }]
+  }
+});
+
+// 🟠 PIE CHART
+new Chart(document.getElementById("pieChart"), {
+  type: 'pie',
+  data: {
+    labels: ['Sunny', 'Cloudy', 'Rainy'],
+    datasets: [{
+      data: [50, 30, 20],
+      backgroundColor: ['blue', 'orange', 'gray']
+    }]
+  }
+});
+</script>
+
+</body>
+</html>

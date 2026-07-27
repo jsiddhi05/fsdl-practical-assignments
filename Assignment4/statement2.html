@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #f2f2f2;
+    }
+
+    .container {
+      width: 400px;
+      margin: 50px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0 10px 0;
+    }
+
+    .gender {
+      margin: 10px 0;
+    }
+
+    .gender label {
+      display: inline;
+      margin-right: 15px;
+      font-weight: normal;
+    }
+
+    button {
+      padding: 10px;
+      background-color: blue;
+      color: white;
+      border: none;
+      width: 100%;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: darkblue;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Student Registration Form</h2>
+
+  <form>
+
+    <!-- Name -->
+    <label>Name:</label>
+    <input type="text" placeholder="Enter name" required>
+
+    <!-- Email -->
+    <label>Email:</label>
+    <input type="email" placeholder="Enter email" required>
+
+    <!-- Gender -->
+    <label>Gender:</label>
+    <div class="gender">
+      <label><input type="radio" name="gender" required> Male</label>
+      <label><input type="radio" name="gender"> Female</label>
+    </div>
+
+    <!-- Course -->
+    <label>Course:</label>
+    <select required>
+      <option value="">Select Course</option>
+      <option>B.Tech</option>
+      <option>B.Sc</option>
+      <option>BCA</option>
+    </select>
+
+    <!-- Address -->
+    <label>Address:</label>
+    <textarea rows="3" required></textarea>
+
+    <!-- Button -->
+    <button type="submit">Register</button>
+
+  </form>
+</div>
+
+</body>
+</html>
